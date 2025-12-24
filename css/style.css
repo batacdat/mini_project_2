@@ -486,6 +486,12 @@ a {
   .footer__bottom {
     padding: 10px 0;
   }
+  .footer__bottom ul li {
+    font-size: 12px;
+  }
+  .footer__bottom ul li:not(:last-child)::after {
+    content: "";
+  }
 }
 @media (min-width: 768px) and (max-width: 1024px) {
   .header__content-bar {
