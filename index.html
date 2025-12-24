@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mini Project 2</title>
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+    <div class="nav__bar" id="navBar">
+        
+        <a href="#">paint</a>
+        <a href="#">paint supplies</a>
+        <a href="#">vintage wares</a>
+        <a href="#">suite goods</a>
+        <a href="#">how-to</a>
+        <a href="#">events & workshops</a>
+        <a href="#">suite inspiration</a>
+    </div>
+
+    <header class="container" >
+        <div class="container-header">
+            <div class="container">
+                <!-- header -->
+                <div class="header">
+                    <div class="header-wraper">
+                        <div class="header__content">
+                            <!-- hien icon bar tren man hinh nho -->
+                           <button class="header__content-bar" id="toggleBtn" aria-label="Toggle Menu">
+    
+                                <svg class="icon-hamburger" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" width="24" height="24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5" />
+                                </svg>
+
+                                <svg class="icon-close" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" width="24" height="24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+                                </svg>
+
+                            </button><!-- hien thanh tim kiem  -->
+                            <input type="text" placeholder="Search" name="search">
+                            <div class="header__content-nav">
+                                
+                                <a href="#" class="fn ">Login </a>
+                                <a href="#" class="fn ">Register </a>
+                                <a href="#" class="fn ">my cart </a>
+                               
+                            </div>
+                            <div class="header__content-user">
+                                <button id="userBtn">
+                                   <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="w-6 h-6">
+                                        <path fill-rule="evenodd" d="M7.5 6a4.5 4.5 0 119 0 4.5 4.5 0 01-9 0zM3.751 20.105a8.25 8.25 0 0116.498 0 .75.75 0 01-.437.695A18.683 18.683 0 0112 22.5c-2.786 0-5.433-.608-7.812-1.7a.75.75 0 01-.437-.695z" clip-rule="evenodd" />
+                                    </svg>
+                                </button>
+                                <div class="header__content-user-info" id="userDropdown">
+                                    <a href="#" >Login</a>
+                                    <a href="#" >Register</a>
+                                    <a href="#" >My Cart</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="header__logo">
+                        <div class="header__logo-logo">
+                            <img src="./images/logo.png" alt="logo">
+                        </div>
+                        <div class="header__logo-icon">
+                            <div class="header__logo-icon-content">
+                                <a href="#">
+                                    <img src="./images/1419008183_bird_twitter-128.png" alt="twitter">
+                                </a>
+                                <a href="#">
+                                    <img src="./images/1419005103_facebook_fb_social_social_media-128.png" alt="facebook">
+                                </a>
+                                <a href="#">
+                                    <img src="./images/1419005101_pinterest-128.png" alt="pinterest">
+                                </a>
+                                <a href="#">
+                                    <img src="./images/1419005085_instagram-128.png" alt="instagram">
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="nav">
+                    <ul>
+                        <li>
+                            <a href="#">paint</a>
+                        </li>
+                        <li>
+                            <a href="#">paint supplies</a>
+                        </li>
+                        <li>
+                            <a href="#">vintage wares</a>
+                        </li>
+                        <li>
+                            <a href="#">suite goods</a>
+                        </li>
+                        <li>
+                            <a href="#">how-to</a>
+                        </li>
+                        <li>
+                            <a href="#">events & workshops</a>
+                        </li>
+                        <li>
+                            <a href="#">suite inspiration</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+           
+                
+        </div>
+    </header>
+    <main class="main container ">
+        <div class="main__wraper">
+            <div class="main__wraper-content">
+                <p>When using display: grid, you can make use of gap utilities on the parent grid
+                        container. This can save on having to add margin utilities to individual grid items
+                        (children of a display: grid container). Gap utilities are responsive by default,
+                        and are generated via our utilities API, based on the $spacers Sass map.
+                </p>
+            </div>
+        </div>
+        <hr>
+        <div class="main__banner">
+            <img id="slideShow"  src="./images/workshops.png" alt="workshops">
+            <!-- <img class="img" src="./images/banner_3.jpg" alt="banner_3"> -->
+            
+        </div>
+        <hr>
+        <div class="main__section1">
+            <div class="main__section1-content">
+                <div class="main__section1-item">
+                    <div class="main__section1-item-title">
+                        <h3>suite inspiration</h3>
+                    </div>
+                    <div class="main__section1-item-img">
+                        <img src="./images/suite inspirtaion icon.png" alt="suite inspiration">
+                    </div>
+                    <div class="main__section1-item-des">
+                        <p>Showcase pieces and our portfolio</p>
+                    </div>
+                </div>
+                <div class="main__section1-item">
+                    <div class="main__section1-item-title">
+                        <h3>workshop &events</h3>
+                    </div>
+                    <div class="main__section1-item-img">
+                        <img src="./images/calendar icon.png" alt="calendar icon">
+                    </div>
+                    <div class="main__section1-item-des">
+                        <p>Our Workshop and Events page</p>
+                    </div>
+                </div>
+                <div class="main__section1-item">
+                    <div class="main__section1-item-title">
+                        <h3>how to</h3>
+                    </div>
+                    <div class="main__section1-item-img">
+                        <img src="./images/how to icon.png" alt="how to icon">
+                    </div>
+                    <div class="main__section1-item-des">
+                        <p>Informationon our decorative paint products</p>
+                    </div>
+                </div>
+                <div class="main__section1-item">
+                    <div class="main__section1-item-title">
+                        <h3>multiple locations</h3>
+                    </div>
+                    <div class="main__section1-item-img">
+                        <img src="./images/location icon.png" alt="location icon">
+                    </div>
+                    <div class="main__section1-item-des">
+                        <p>Stop by one of our shops in Huntington Station or Brooklyn, NY.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <hr>
+        <div class="main__section2">
+            <div class="main__section2-content">
+                <div class="main__section2-item">
+                    <img src="./images/the shops image.png" alt="the shops">
+                </div>
+                <div class="main__section2-item">
+                    <img src="./images/the studios image.png" alt="the studios">
+                </div>
+            </div>
+        </div>
+    </main>
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__container-content">
+                <div class="footer__container-item">
+                    <h3>Stores</h3>
+                    <div class="footer__container-item-des">
+                        <p>Huntington</p>
+                        <p>1038 New York Ave. Huntington Station, NY 11746 *located inside Yankee Peddler</p>
+                        <p>631-560-9759</p>
+                        <p>Brooklyn</p>
+                        <p>141 Montague St. Brooklyn, NY 11201 *located inside Brooklyn Flea</p>
+                        <p>718-923-9888</p>
+                    </div>
+                </div>
+                <div class="footer__container-item">
+                    <h3>
+                        about us
+                    </h3>
+                    <div class="">
+                        <p>At Suite Pieces we believe not all vintage is created equal. Although we find great
+                                pieces that need only be admired, we find many others that are in need of tender
+                                love &
+                                care. Whether they are too blemished to be worth repair or are simply the wrong
+                                color.
+                        </p>
+                        <div class="footer__logo-icon">
+                            <a href="#">
+                                <img src="./images/1419008183_bird_twitter-128.png" alt="twitter">
+                            </a>
+                            <a href="#">
+                                <img src="./images/1419005103_facebook_fb_social_social_media-128.png" alt="facebook">
+                            </a>
+                            <a href="#">
+                                <img src="./images/1419005101_pinterest-128.png" alt="pinterest">
+                            </a>
+                            <a href="#">
+                                <img src="./images/1419005085_instagram-128.png" alt="instagram">
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="footer__container-item">
+                    <h3>
+                        Join our newsletter
+                    </h3>
+                    <div class="">
+                        <input type="text" placeholder="email" name="email" disabled class="footer__container-item-icon">
+                        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor
+                                incididunt, ut labore et dolore magna aliqua.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="footer__bottom">
+            <ul>
+                <li>Contact us</li>
+                <li>press</li>
+                <li>Privacy policy</li>
+                <li>terms & conditions</li>
+            </ul>
+        </div>
+    </footer>
+<script src="./index.js"></script>
+</body>
+</html>

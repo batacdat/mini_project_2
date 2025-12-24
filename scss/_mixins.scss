@@ -1,0 +1,36 @@
+@use 'sass:color';
+
+@mixin btn-hover ($bg-color, $text-color) {
+    background-color: white;
+    color: black;
+    padding: 8px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 600;
+    text-transform: uppercase;
+    transition: background-color 0.3s ease, color 0.3s ease;
+    &:hover {
+        background-color: lighten($bg-color, 10%);
+        color: lighten($text-color, 10%);
+    }
+}
+
+
+@mixin btn-focus ($bg-color, $text-color) {
+    background-color: white;
+    color: black;
+    padding: 8px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 600;
+    text-transform: uppercase;
+     transition: background-color 0.3s ease, color 0.3s ease;
+    &:focus {
+        background-color: lighten($bg-color, 10%);
+        color: lighten($text-color, 10%);
+    }
+}
